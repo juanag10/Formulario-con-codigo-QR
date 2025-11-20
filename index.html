@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Contacto con QR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Agregar Contacto</h2>
+
+<div class="container">
+    <form id="contactForm">
+        <div class="profile-pic-container">
+            <img id="previewImg" src="https://via.placeholder.com/120" alt="Foto de contacto">
+            <label class="upload-btn">
+                Elegir Foto
+                <input type="file" id="photo" accept="image/*">
+            </label>
+        </div>
+
+        <label>Nombre:</label>
+        <input type="text" id="name" required placeholder="Ej: María Pérez">
+
+        <label>Teléfono:</label>
+        <input type="tel" id="phone" required placeholder="+1 809 555 5555">
+
+        <label>Correo:</label>
+        <input type="email" id="email" required placeholder="email@ejemplo.com">
+
+        <button type="submit">Generar QR</button>
+    </form>
+
+    <div id="qrcode"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
